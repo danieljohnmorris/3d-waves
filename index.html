@@ -91,15 +91,15 @@
     // Colours
     const s = 1.0;
     const colors = {
-      deep:  new THREE.Color(palette.col1[0] * s * 0.6, palette.col1[1] * s * 0.5, palette.col1[2] * s * 0.7),
-      mid:   new THREE.Color(palette.col2[0] * s * 0.8, palette.col2[1] * s * 0.6, palette.col2[2] * s * 0.9),
-      crest: new THREE.Color(palette.col2[0] * s + 0.12, palette.col2[1] * s + 0.10, palette.col2[2] * s + 0.16),
-      foam:  new THREE.Color(palette.col3[0] * s + 0.20, palette.col3[1] * s + 0.18, palette.col3[2] * s + 0.24),
+      deep:  new THREE.Color(palette.col1[0] + 0.10, palette.col1[1] + 0.08, palette.col1[2] + 0.20),
+      mid:   new THREE.Color(palette.col2[0] + 0.18, palette.col2[1] + 0.14, palette.col2[2] + 0.30),
+      crest: new THREE.Color(palette.col2[0] + 0.30, palette.col2[1] + 0.24, palette.col2[2] + 0.40),
+      foam:  new THREE.Color(palette.col3[0] + 0.40, palette.col3[1] + 0.36, palette.col3[2] + 0.50),
     };
 
     // Lights
-    scene.add(new THREE.AmbientLight(0x3d2e5c, 0.6));
-    const dirLight = new THREE.DirectionalLight(0x705c94, 1.0);
+    scene.add(new THREE.AmbientLight(0x5c448a, 0.8));
+    const dirLight = new THREE.DirectionalLight(0x9480c0, 1.2);
     dirLight.position.set(30, 80, 40);
     scene.add(dirLight);
     const rimLight = new THREE.DirectionalLight(0x1a2244, 0.3);
